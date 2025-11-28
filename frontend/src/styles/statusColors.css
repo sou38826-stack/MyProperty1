@@ -1,0 +1,11 @@
+/* Status badge color tokens */
+.status-badge{display:inline-block;padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px;text-transform:capitalize}
+.status-badge.status-approved{background:#DCFCE7;color:#15803D}
+.status-badge.status-pending{background:#FEF3C7;color:#B45309}
+.status-badge.status-rejected{background:#FEE2E2;color:#B91C1C}
+
+/* legacy names used elsewhere */
+.status-chip{display:inline-block;padding:6px 10px;border-radius:999px;font-weight:700;font-size:13px}
+.status-chip.approved{background:#DCFCE7;color:#15803D}
+.status-chip.pending{background:#FEF3C7;color:#B45309}
+.status-chip.rejected{background:#FEE2E2;color:#B91C1C}

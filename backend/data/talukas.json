@@ -1,0 +1,8 @@
+{
+  "Bengaluru Urban": ["Bengaluru North", "Bengaluru East", "Bengaluru South", "Anekal", "Dasarahalli"],
+  "Bengaluru Rural": ["Doddaballapura", "Hoskote", "Nelamangala"],
+  "Mysuru": ["Mysuru North", "Mysuru South", "Nanjangud", "Hunsur", "Periyapatna"],
+  "Belagavi": ["Gokak", "Chikodi", "Bailhongal", "Saundatti", "Khanapur"],
+  "Udupi": ["Kundapura", "Karkala", "Byndoor", "Udupi"],
+  "Davanagere": ["Davanagere North", "Davanagere South", "Harihara"]
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "U_1764296071105_xp2t",
+    "name": "Soujanya",
+    "mobile": "6546546546",
+    "gender": "female",
+    "date_created": "2025-11-28T02:14:31.106Z"
+  },
+  {
+    "id": "U_1764274985633_dzk7",
+    "name": "Sarita",
+    "mobile": "8123804872",
+    "gender": "female",
+    "date_created": "2025-11-27T20:23:05.634Z"
+  },
+  {
+    "id": "U_1764271531538_p134",
+    "name": "Sarita",
+    "mobile": "4343434343",
+    "gender": "female",
+    "date_created": "2025-11-27T19:25:31.538Z"
+  },
+  {
+    "id": "24e1e208-976b-4c99-afef-3bdab94fcf3d",
+    "name": "Mahantesh",
+    "email": "mahanteshryavanaki3@gmail.com",
+    "password": "$2a$10$3BnuTIKIrkTeA45vRPpMyOPioj9vUFz.GWdSlFHkcDG7rmy3Uxe0e",
+    "role": "user",
+    "createdAt": "2025-11-11T10:10:28.671Z"
+  },
+  {
+    "id": "a485ce77-3ac2-4a5f-94c9-bfa87c8878e8",
+    "name": "Sarita",
+    "email": "sarita@gmail.com",
+    "password": "$2a$10$8f/qs4.m2vZAA/ao8hQdnO8H0N8sWyEboVQ3Hul3BF.ODmGWCpPri",
+    "role": "user",
+    "createdAt": "2025-11-11T10:56:43.074Z"
+  },
+  {
+    "id": "775a7b6d-d5fd-4df1-9d37-7bffad111b94",
+    "name": "nandish",
+    "email": "nandish@gmail.com",
+    "password": "$2a$10$iXu9M//P.M1JuGWGywsNGOvt0VHE9X9e0yLAuK3PLXqjh1Zs0YRJW",
+    "role": "admin",
+    "createdAt": "2025-11-11T11:06:24.884Z"
+  },
+  {
+    "id": "admin-local-1",
+    "name": "Local Admin",
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "role": "admin",
+    "createdAt": "2025-11-12T00:00:00.000Z"
+  }
+]

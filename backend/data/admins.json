@@ -1,0 +1,8 @@
+[
+  {
+    "_id": "690b17d01b5cbb06b7ed7134",
+    "id": "ADMIN001",
+    "email": "admin@example.com",
+    "password_hash": "12345"
+  }
+]
